@@ -1,20 +1,23 @@
 # Mining RAG Pipeline Console
 
-## 项目简介
+**English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-Mining RAG Pipeline Console 是一个面向矿业研究场景的本地 RAG 问答系统。它将矿业新闻、政策资料、价格线索和项目事件组织成可检索知识库，并通过 FastAPI 与 Web 控制台提供中文或中英混合问答、引用展示、检索审计和模型增强回答。
+A local, evidence-first retrieval-augmented generation (RAG) assistant for mining research.
 
-Mining RAG Pipeline Console is a local RAG assistant for mining research workflows. It organizes mining news, policy material, price context and project events into a searchable knowledge base, then exposes Chinese or mixed Chinese/English Q&A through a FastAPI API and Web console with citations, retrieval audit traces and optional model-enhanced answers.
+It indexes news, policy material, price context and project events. A FastAPI service and web console provide a fast citation-based answer, auditable retrieval traces and optional model enhancement. Public price proxies are distinct from licensed market data.
 
-## 核心能力 / Key Features
+The bundled snapshot and regression tests are useful for local demonstrations, not a live trading feed or financial advice.
 
-- 快速首答 / Fast first answer: `/query` 先返回基于引用的快速答案，DeepSeek V4 Pro 增强回答作为第二阶段执行。
-- 宽泛问题检索 / Broad-query retrieval: 面向矿业政策、价格趋势、项目新闻和供应链风险自动展开查询并重排证据。
-- 可审计引用 / Auditable citations: 每个答案保留 citation、命中段、中文概括、选中原因和 `retrieval_trace`。
-- 双语问题支持 / Bilingual query support: 支持中文、英文和中英混合矿业问题。
-- 本地可运行 / Local runnable stack: 提供采集、索引、查询、Web 控制台、QA、评测和 Docker 运行路径。
+## Documentation
 
-## 最新验证 / Latest Validation
+This page is a localized project introduction. Follow the links for the detailed technical documentation.
+
+- [Run guide](RUN.md)
+- [Data notes](DATA_NOTES.md)
+- [Evaluation report](EVAL_REPORT.md)
+- [Detailed Chinese guide](README.zh-CN.md)
+
+## Project-reported validation
 
 | Check | Result |
 | --- | --- |
